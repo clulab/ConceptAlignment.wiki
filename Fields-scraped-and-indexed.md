@@ -4,13 +4,13 @@
     | ---------------------- | -------------------- | ------------- |
     | id                     | ✓                    |               |
     | created                | ✓                    |               |
-    | name                   |                      | ✓             |
-    | description            | ✓                    | ✓             |
+    | name                   |                      |               |
+    | description            | ✓                    |               |
     | parameters             |                      |               |
-    | parameters.name        | ✓                    | ✓             |
+    | parameters.name        | ✓                    |               |
     | parameters.description |                      | ✓             |
     | outputs                |                      |               |
-    | outputs.name           |                      | ✓             |
+    | outputs.name           |                      |               |
     | outputs.description    | ✓                    | ✓             |
 
   * Cube
@@ -18,25 +18,25 @@
     | ---------------------------- | ------------------- | ------------ |
     | id                           | ✓                   |              |
     | created                      | ✓                   |              |
-    | name                         |                     | ✓            |
-    | description                  | ✓                   | ✓            |
+    | name                         |                     |              |
+    | description                  | ✓                   |              |
     | parameters                   |                     |              |
-    | parameters.name              | ✓                   | ✓            |
+    | parameters.name              | ✓                   |              |
     | parameters.description       |                     | ✓            |
     | independent_vars             |                     |              |
-    | independent_vars._           | ✓                   | ✓            |
+    | independent_vars._           | ✓                   |              |
     | dependent_vars               |                     |              |
-    | dependent_vars._             | ✓                   | ✓            |
+    | dependent_vars._             | ✓                   |              |
 
 * ISI (Information Sciences Institute, USC Viterbi)
   * Datamart
     | Field                        | Required for scrape | Used in index|
     | ---------------------------- | ------------------- | ------------ |
     | dataset_id                   | ✓                   |              |
-    | name                         | ✓                   | ✓            |
-    | description                  | ✓                   | ✓            |
-    | url                          | ✓                   | ✓            |
+    | name                         | ✓                   |              |
+    | description                  | ✓                   |              |
+    | url                          | ✓                   |              |
     |                              |                     |              |
     | variable_id                  | ✓                   |              |
-    | name                         | ✓                   | ✓            |
-    | description                  | ✓                    | ✓            |
+    | name                         | ✓                   |              |
+    | description                  | ✓                   | ✓            |
