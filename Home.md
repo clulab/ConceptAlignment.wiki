@@ -2,6 +2,4 @@ Welcome to the ConceptAlignment wiki!
 
 ## Table of Contents
 
-* Fields scraped/indexed
-  * SuperMaaS (Galois)
-  * ISI (Information Sciences Institute)
+* [Fields scraped and indexed](./Fields-scraped-and-indexed)
