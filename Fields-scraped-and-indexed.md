@@ -10,8 +10,8 @@
     | parameters.name        | ✓                   |               |
     | parameters.description |                     | ✓             |
     | outputs                |                     |               |
-    | outputs.name           |                     |               |
-    | outputs.description    | ✓                   | ✓             |
+    | outputs.name           | ✓                   |               |
+    | outputs.description    |                     | ✓             |
 
   * Cube
     | Field                        | Required for scrape | Used in index |
