@@ -1,42 +1,42 @@
 * SuperMaaS (Galois)
   * Model
-    | Field                  | Required for scrape  | Used in index |
-    | ---------------------- | -------------------- | ------------- |
-    | id                     | ✓                    |               |
-    | created                | ✓                    |               |
-    | name                   |                      |               |
-    | description            | ✓                    |               |
-    | parameters             |                      |               |
-    | parameters.name        | ✓                    |               |
-    | parameters.description |                      | ✓             |
-    | outputs                |                      |               |
-    | outputs.name           |                      |               |
-    | outputs.description    | ✓                    | ✓             |
+    | Field                  | Required for scrape | Used in index |
+    | ---------------------- | :-----------------: | :-----------: |
+    | id                     | ✓                   |               |
+    | created                | ✓                   |               |
+    | name                   |                     |               |
+    | description            | ✓                   |               |
+    | parameters             |                     |               |
+    | parameters.name        | ✓                   |               |
+    | parameters.description |                     | ✓             |
+    | outputs                |                     |               |
+    | outputs.name           |                     |               |
+    | outputs.description    | ✓                   | ✓             |
 
   * Cube
-    | Field                        | Required for scrape | Used in index|
-    | ---------------------------- | ------------------- | ------------ |
-    | id                           | ✓                   |              |
-    | created                      | ✓                   |              |
-    | name                         |                     |              |
-    | description                  | ✓                   |              |
-    | parameters                   |                     |              |
-    | parameters.name              | ✓                   |              |
-    | parameters.description       |                     | ✓            |
-    | independent_vars             |                     |              |
-    | independent_vars._           | ✓                   |              |
-    | dependent_vars               |                     |              |
-    | dependent_vars._             | ✓                   |              |
+    | Field                        | Required for scrape | Used in index |
+    | ---------------------------- | :-----------------: | :-----------: |
+    | id                           | ✓                   |               |
+    | created                      | ✓                   |               |
+    | name                         |                     |               |
+    | description                  | ✓                   |               |
+    | parameters                   |                     |               |
+    | parameters.name              | ✓                   |               |
+    | parameters.description       |                     | ✓             |
+    | independent_vars             |                     |               |
+    | independent_vars._           | ✓                   |               |
+    | dependent_vars               |                     |               |
+    | dependent_vars._             | ✓                   |               |
 
 * ISI (Information Sciences Institute, USC Viterbi)
   * Datamart
-    | Field                        | Required for scrape | Used in index|
-    | ---------------------------- | ------------------- | ------------ |
-    | dataset_id                   | ✓                   |              |
-    | name                         | ✓                   |              |
-    | description                  | ✓                   |              |
-    | url                          | ✓                   |              |
-    |                              |                     |              |
-    | variable_id                  | ✓                   |              |
-    | name                         | ✓                   |              |
-    | description                  | ✓                   | ✓            |
+    | Field                        | Required for scrape | Used in index |
+    | ---------------------------- | :-----------------: | :-----------: |
+    | dataset_id                   | ✓                   |               |
+    | name                         | ✓                   |               |
+    | description                  | ✓                   |               |
+    | url                          | ✓                   |               |
+    |                              |                     |               |
+    | variable_id                  | ✓                   |               |
+    | name                         | ✓                   |               |
+    | description                  | ✓                   | ✓             |
