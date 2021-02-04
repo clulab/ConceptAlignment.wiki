@@ -1,32 +1,32 @@
 * SuperMaaS (Galois)
   * Model
-    | Field                  | Scraped  | Indexed |
-    | ---------------------- | -------- | ------- |
-    | id                     | required |         |
-    | created                | required |         |
-    | name                   | optional | yes     |
-    | description            | required | yes     |
-    | parameters             | optional |         |
-    | parameters.name        | required | yes     |
-    | parameters.description | optional | yes     |
-    | outputs                | optional |         |
-    | outputs.name           | optional | yes     |
-    | outputs.description    | optional | yes     |
+    | Field                  | Required for scrape  | Used in index |
+    | ---------------------- | -------------------- | ------------- |
+    | id                     | ✓                    |               |
+    | created                | ✓                    |               |
+    | name                   |                      | ✓             |
+    | description            | ✓                    | ✓             |
+    | parameters             |                      |               |
+    | parameters.name        | ✓                    | ✓             |
+    | parameters.description |                      | ✓             |
+    | outputs                |                      |               |
+    | outputs.name           |                      | ✓             |
+    | outputs.description    |                      | ✓             |
 
   * Cube
-    | Field                        | Scraped  | Indexed |
-    | ---------------------------- | -------- | ------- |
-    | id                           | required |         |
-    | created                      | required |         |
-    | name                         | optional | yes     |
-    | description                  | required | yes     |
-    | parameters                   | optional |         |
-    | parameters.name              | required | yes     |
-    | parameters.description       | optional | yes     |
-    | independent_vars             | optional |         |
-    | independent_vars._           | required | yes     |
-    | dependent_vars               | optional |         |
-    | dependent_vars._             | required | yes     |
+    | Field                        | Required for scrape | Used in index|
+    | ---------------------------- | ------------------- | ------------ |
+    | id                           | ✓                   |              |
+    | created                      | ✓                   |              |
+    | name                         |                     | ✓            |
+    | description                  | ✓                   | ✓            |
+    | parameters                   |                     |              |
+    | parameters.name              | ✓                   | ✓            |
+    | parameters.description       |                     | ✓            |
+    | independent_vars             |                     |              |
+    | independent_vars._           | ✓                   | ✓            |
+    | dependent_vars               |                     |              |
+    | dependent_vars._             | ✓                   | ✓            |
 
 * ISI (Information Sciences Institute, USC Viterbi)
   * Datamart
