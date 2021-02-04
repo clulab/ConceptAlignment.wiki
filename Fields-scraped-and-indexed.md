@@ -11,7 +11,7 @@
     | parameters.description |                      | ✓             |
     | outputs                |                      |               |
     | outputs.name           |                      | ✓             |
-    | outputs.description    |                      | ✓             |
+    | outputs.description    | ✓                    | ✓             |
 
   * Cube
     | Field                        | Required for scrape | Used in index|
@@ -30,3 +30,13 @@
 
 * ISI (Information Sciences Institute, USC Viterbi)
   * Datamart
+    | Field                        | Required for scrape | Used in index|
+    | ---------------------------- | ------------------- | ------------ |
+    | dataset_id                   | ✓                   |              |
+    | name                         | ✓                   | ✓            |
+    | description                  | ✓                   | ✓            |
+    | url                          | ✓                   | ✓            |
+    |                              |                     |              |
+    | variable_id                  | ✓                   |              |
+    | name                         | ✓                   | ✓            |
+    | description                  | ✓                    | ✓            |
