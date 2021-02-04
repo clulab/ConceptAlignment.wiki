@@ -1,2 +1,2 @@
 # Table of Contents
-* Fields scraped/indexed
+* [Fields scraped and indexed](./Fields-scraped-and-indexed)
