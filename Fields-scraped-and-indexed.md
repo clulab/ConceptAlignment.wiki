@@ -1,3 +1,5 @@
+A recent version of the [scraped data](https://drive.google.com/file/d/1NhmBUs6j0V75eiMUt_swiHCmYTlnpDwu/view?usp=sharing) can be be downloaded.
+
 * SuperMaaS (Galois)
   * Model
     | Field                  | Required for scrape | Used in index | Shown in output | Used internally |
