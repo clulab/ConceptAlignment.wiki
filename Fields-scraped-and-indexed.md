@@ -28,7 +28,7 @@
     | dependent_vars               |                     |               |                 | ✓               |
     | dependent_vars._             | ✓                   |               | ✓               |                 |
 
-* ISI (Information Sciences Institute, USC Viterbi)
+* ISI (Information Sciences Institute, USC Viterbi) as [documented](https://datamart-upload.readthedocs.io/en/latest/)
   * Datamart
     | Field                        | Required for scrape | Used in index | Shown in output | Used internally |
     | ---------------------------- | :-----------------: | :-----------: | :-------------: | :-------------: |
