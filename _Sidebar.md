@@ -1,2 +1,4 @@
 # Table of Contents
-* [Fields scraped and indexed](./Fields-scraped-and-indexed)
+* [Fields Scraped and Indexed](./Fields-Scraped-and-Indexed)
+* [SuperMaaS Metadata](./SuperMaaS-Metadata)
+
