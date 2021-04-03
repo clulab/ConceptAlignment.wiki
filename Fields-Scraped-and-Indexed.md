@@ -1,6 +1,6 @@
 A recent version of the [scraped data](https://drive.google.com/file/d/1NhmBUs6j0V75eiMUt_swiHCmYTlnpDwu/view?usp=sharing) can be be downloaded.
 
-* SuperMaaS (Galois) as [documented](https://gitlab-ext.galois.com/world-modelers/galois-internal/supermaas/-/blob/master/docs/metadata.md) or from a [local copy](../SuperMaaS-Metadata)
+* SuperMaaS (Galois) as [documented](https://gitlab-ext.galois.com/world-modelers/galois-internal/supermaas/-/blob/master/docs/metadata.md) or from a [local copy](./SuperMaaS-Metadata)
   * Model
     | Field                  | Required for scrape | Used in index | Shown in output | Used internally |
     | ---------------------- | :-----------------: | :-----------: | :-------------: | :-------------: |
