@@ -7,10 +7,12 @@ A recent version of the [scraped data](https://drive.google.com/file/d/1NhmBUs6j
     | id                     | ✓                   |               | ✓               |                 |
     | created                | ✓                   |               |                 | ✓               |
     | name                   |                     |               |                 |                 |
+    | tags                   |                     |               |                 |                 |
     | description            | ✓                   |               |                 |                 |
     | parameters             |                     |               |                 | ✓               |
     | parameters.name        | ✓                   |               | ✓               |                 |
     | parameters.description |                     | ✓             | ✓               |                 |
+    | parameters.tags        |                     |               |                 |                 |
     | outputs                |                     |               |                 | ✓               |
     | outputs.name           | ✓                   |               | ✓               |                 |
     | outputs.description    |                     | ✓             | ✓               |                 |
@@ -22,9 +24,10 @@ A recent version of the [scraped data](https://drive.google.com/file/d/1NhmBUs6j
     | created                      | ✓                   |               |                 | ✓               |
     | name                         |                     |               |                 |                 |
     | description                  | ✓                   |               |                 |                 |
+    | tags                         |                     |               |                 |                 |
     | parameters                   |                     |               |                 | ✓               |
     | parameters.name              | ✓                   |               | ✓               |                 |
-    | parameters.description       |                     | ✓             | ✓               |                 |
+    | parameters.description?      |                     | ✓             | ✓               |                 |
     | independent_vars             |                     |               |                 | ✓               |
     | independent_vars._           | ✓                   |               | ✓               |                 |
     | dependent_vars               |                     |               |                 | ✓               |
