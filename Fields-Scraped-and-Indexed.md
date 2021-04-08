@@ -1,4 +1,6 @@
-A recent version of the [scraped data](https://drive.google.com/file/d/1NhmBUs6j0V75eiMUt_swiHCmYTlnpDwu/view?usp=sharing) can be be downloaded.
+A recent version of the bottom-up, [scraped data](https://drive.google.com/file/d/1NhmBUs6j0V75eiMUt_swiHCmYTlnpDwu/view?usp=sharing) can be be downloaded.
+
+The top-down concepts live in [ontologies](https://github.com/WorldModelers/Ontologies), usually the [flat](https://github.com/WorldModelers/Ontologies/blob/master/wm_flat_metadata.yml) or [compositional](https://github.com/WorldModelers/Ontologies/blob/master/CompositionalOntology_v2.1_metadata.yml) ones.
 
 * SuperMaaS (Galois) as [documented](https://gitlab-ext.galois.com/world-modelers/galois-internal/supermaas/-/blob/master/docs/metadata.md) or from a [local copy](./SuperMaaS-Metadata)
   * Model
