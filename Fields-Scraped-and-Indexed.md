@@ -8,16 +8,18 @@ The top-down concepts live in [ontologies](https://github.com/WorldModelers/Onto
     | ---------------------- | :-----------------: | :-----------: | :-------------: | :-------------: |
     | id                     | ✓                   |               | ✓               |                 |
     | created                | ✓                   |               |                 | ✓               |
-    | name                   |                     |               |                 |                 |
-    | tags                   |                     |               |                 |                 |
+    | name                   | ?                   |               |                 |                 |
+    | tags                   | ?                   |               |                 |                 |
     | description            | ✓                   |               |                 |                 |
-    | parameters             |                     |               |                 | ✓               |
+    | parameters             | -                   |               |                 | ✓               |
     | parameters.name        | ✓                   |               | ✓               |                 |
-    | parameters.description |                     | ✓             | ✓               |                 |
-    | parameters.tags        |                     |               |                 |                 |
-    | outputs                |                     |               |                 | ✓               |
+    | parameters.description | ?                   | ✓             | ✓               |                 |
+    | parameters.tags        | ?                   |               |                 |                 |
+    | outputs                | -                   |               |                 | ✓               |
     | outputs.name           | ✓                   |               | ✓               |                 |
-    | outputs.description    |                     | ✓             | ✓               |                 |
+    | outputs.description    | ?                   | ✓             | ✓               |                 |
+
+  scrape key: ✓ = required, ? = optional, - = organizational entry
 
   * Cube
     | Field                        | Required for scrape | Used in index | Shown in output | Used internally |
