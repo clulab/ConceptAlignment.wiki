@@ -13,10 +13,11 @@ The top-down concepts live in [ontologies](https://github.com/WorldModelers/Onto
     | description            | ✓                   |               |                 |                 |
     | parameters             | -                   |               |                 | ✓               |
     | parameters.name        | ✓                   |               | ✓               |                 |
+    | parameters.tags        | ?                   | ✓             |                 |                 |
     | parameters.description | ?                   | ✓             | ✓               |                 |
-    | parameters.tags        | ?                   |               |                 |                 |
     | outputs                | -                   |               |                 | ✓               |
     | outputs.name           | ✓                   |               | ✓               |                 |
+    | outputs.tags           | ?                   | ✓             |                 |                 |
     | outputs.description    | ?                   | ✓             | ✓               |                 |
 
   scrape key: ✓ = required, ? = optional, - = organizational entry
@@ -27,8 +28,8 @@ The top-down concepts live in [ontologies](https://github.com/WorldModelers/Onto
     | id                           | ✓                   |               | ✓               |                 |
     | created                      | ✓                   |               |                 | ✓               |
     | name                         |                     |               |                 |                 |
-    | description                  | ✓                   |               |                 |                 |
-    | tags                         | ?                   |               |                 |                 |
+    | tags                         | ?                   | ✓             |                 |                 |
+    | description                  | ✓                   | ✓             |                 |                 |
     | parameters                   | -                   |               |                 | ✓               |
     | parameters.name              | ✓                   |               | ✓               |                 |
     | parameters.description       | ?                   | ✓             | ✓               |                 |
