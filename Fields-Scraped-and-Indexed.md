@@ -28,14 +28,16 @@ The top-down concepts live in [ontologies](https://github.com/WorldModelers/Onto
     | created                      | ✓                   |               |                 | ✓               |
     | name                         |                     |               |                 |                 |
     | description                  | ✓                   |               |                 |                 |
-    | tags                         |                     |               |                 |                 |
-    | parameters                   |                     |               |                 | ✓               |
+    | tags                         | ?                   |               |                 |                 |
+    | parameters                   | -                   |               |                 | ✓               |
     | parameters.name              | ✓                   |               | ✓               |                 |
-    | parameters.description?      |                     | ✓             | ✓               |                 |
-    | independent_vars             |                     |               |                 | ✓               |
+    | parameters.description       | ?                   | ✓             | ✓               |                 |
+    | independent_vars             | -                    |               |                 | ✓               |
     | independent_vars._           | ✓                   |               | ✓               |                 |
-    | dependent_vars               |                     |               |                 | ✓               |
+    | dependent_vars               | -                   |               |                 | ✓               |
     | dependent_vars._             | ✓                   |               | ✓               |                 |
+
+  scrape key: ✓ = required, ? = optional, - = organizational entry
 
 * ISI (Information Sciences Institute, USC Viterbi) as [documented](https://datamart-upload.readthedocs.io/en/latest/)
   * Datamart
