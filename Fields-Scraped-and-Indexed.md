@@ -1,4 +1,4 @@
-A recent version of the bottom-up, [scraped data](https://drive.google.com/file/d/1NhmBUs6j0V75eiMUt_swiHCmYTlnpDwu/view?usp=sharing) can be be downloaded.
+A recent version of the bottom-up, [scraped data](https://drive.google.com/drive/folders/1TL4AKrYKR7ieDr7mqvDFjiA30bogvqqQ?usp=sharing) can be be downloaded from datamart files.
 
 The top-down concepts live in [ontologies](https://github.com/WorldModelers/Ontologies), usually the [flat](https://github.com/WorldModelers/Ontologies/blob/master/wm_flat_metadata.yml) or [compositional](https://github.com/WorldModelers/Ontologies/blob/master/CompositionalOntology_v2.1_metadata.yml) ones.
 
