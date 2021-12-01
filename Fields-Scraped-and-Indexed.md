@@ -45,18 +45,59 @@ The bottom-up formats and the data extracted for use in alignment is described i
     | Field                  | Required for scrape | Used in index | Shown in output | Used internally |
     | ---------------------- | :-----------------: | :-----------: | :-------------: | :-------------: |
     | id                     |                     |               |                 |                 |
-    | created                |                     |               |                 |                 |
     | name                   |                     |               |                 |                 |
-    | tags                   |                     |               |                 |                 |
+    | family_name            |                     |               |                 |                 |
     | description            |                     |               |                 |                 |
+    | created_at             |                     |               |                 |                 |
+    | category               |                     |               |                 |                 |
+    | maintainer             |                     |               |                 |                 |
+    | image                  |                     |               |                 |                 |
+    | observed_data          |                     |               |                 |                 |
+    | is_stochastic          |                     |               |                 |                 |
+    | tags                   |                     |               |                 |                 |
+    | geography              |                     |               |                 |                 |
+    | period                 |                     |               |                 |                 |
+    |                        |                     |               |                 |                 |
     | parameters             |                     |               |                 |                 |
-    | parameters.name        |                     |               |                 |                 |
-    | parameters.tags        |                     |               |                 |                 |
-    | parameters.description |                     |               |                 |                 |
+    | _.name                 |                     |               |                 |                 |
+    | _.display_name         |                     |               |                 |                 |
+    | _.description          |                     |               |                 |                 |
+    | _.type                 |                     |               |                 |                 |
+    | _.unit                 |                     |               |                 |                 |
+    | _.unit_description     |                     |               |                 |                 |
+    | _.ontologies           |                     |               |                 |                 |
+    | _.is_drilldown         |                     |               |                 |                 |
+    | _.additional_options   |                     |               |                 |                 |
+    | _.data_type            |                     |               |                 |                 |
+    | _.default              |                     |               |                 |                 |
+    | _.choices              |                     |               |                 |                 |
+    | _.min                  |                     |               |                 |                 |
+    | _.max                  |                     |               |                 |                 |
+    |                        |                     |               |                 |                 |
     | outputs                |                     |               |                 |                 |
-    | outputs.name           |                     |               |                 |                 |
-    | outputs.tags           |                     |               |                 |                 |
-    | outputs.description    |                     |               |                 |                 |
+    | _.name                 |                     |               |                 |                 |
+    | _.display_name         |                     |               |                 |                 |
+    | _.description          |                     |               |                 |                 |
+    | _.type                 |                     |               |                 |                 |
+    | _.unit                 |                     |               |                 |                 |
+    | _.unit_description     |                     |               |                 |                 |
+    | _.ontologies           |                     |               |                 |                 |
+    | _.is_primary           |                     |               |                 |                 |
+    | _.additional_options   |                     |               |                 |                 |
+    | _.data_resolution      |                     |               |                 |                 |
+    | _.choices              |                     |               |                 |                 |
+    | _.min                  |                     |               |                 |                 |
+    | _.max                  |                     |               |                 |                 |
+    |                        |                     |               |                 |                 |
+    | qualifier_outputs      |                     |               |                 |                 |
+    | _.name                 |                     |               |                 |                 |
+    | _.display_name         |                     |               |                 |                 |
+    | _.description          |                     |               |                 |                 |
+    | _.type                 |                     |               |                 |                 |
+    | _.unit                 |                     |               |                 |                 |
+    | _.unit_description     |                     |               |                 |                 |
+    | _.ontologies           |                     |               |                 |                 |
+    | _.related_features     |                     |               |                 |                 |
 
   scrape key: ✓ = required, ? = optional, - = organizational entry
 
