@@ -111,12 +111,12 @@ The bottom-up formats and the data extracted for use in alignment is described i
     | tags                   | ?                   |               |                 |                 |
     | description            | ✓                   |               |                 |                 |
     |                        |                     |               |                 |                 |
-    | parameters             | -                   |               |                 | ✓               |
+    | parameters             | -                   |               |                 |                 |
     | _.name                 | ✓                   |               | ✓               |                 |
     | _.tags                 | ?                   | ✓             |                 |                 |
     | _.description          | ?                   | ✓             | ✓               |                 |
     |                        |                     |               |                 |                 |
-    | outputs                | -                   |               |                 | ✓               |
+    | outputs                | -                   |               |                 |                 |
     | _.name                 | ✓                   |               | ✓               |                 |
     | _.tags                 | ?                   | ✓             |                 |                 |
     | _.description          | ?                   | ✓             | ✓               |                 |
@@ -132,15 +132,20 @@ The bottom-up formats and the data extracted for use in alignment is described i
     | tags                         | ?                   | ✓             |                 |                 |
     | description                  | ✓                   | ✓             |                 |                 |
     |                              |                     |               |                 |                 |
-    | parameters                   | -                   |               |                 | ✓               |
+    | parameters                   | -                   |               |                 |                 |
     | _.name                       | ✓                   |               | ✓               |                 |
     | _.description                | ?                   | ✓             | ✓               |                 |
+    | _.tags                       | ?                   | ✓             |                 |                 |
     |                              |                     |               |                 |                 |
-    | independent_vars             | -                    |               |                 | ✓               |
-    | \_._                         | ✓                   |               | ✓               |                 |
+    | independent_vars             | -                    |               |                 |                 |
+    | _.name                       | ✓                   |               | ✓               |                 |
+    | _.description                | ?                   | ✓             | ✓               |                 |
+    | _.tags                       | ?                   | ✓             |                 |                 |
     |                              |                     |               |                 |                 |
-    | dependent_vars               | -                   |               |                 | ✓               |
-    | \_._                         | ✓                   |               | ✓               |                 |
+    | dependent_vars               | -                   |               |                 |                 |
+    | _.name                       | ✓                   |               | ✓               |                 |
+    | _.description                | ?                   | ✓             | ✓               |                 |
+    | _.tags                       | ?                   | ✓             |                 |                 |
 
   scrape key: ✓ = required, ? = optional, - = organizational entry
 
