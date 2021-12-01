@@ -9,16 +9,16 @@ The bottom-up formats and the data extracted for use in alignment is described i
     | id                     | ✓                   |               | ✓               |                 |
     | name                   | ✓                   |               |                 |                 |
     | family_name            |                     |               |                 |                 |
-    | description            | ✓                   | *             |                 |                 |
+    | description            | ✓                   | /             |                 |                 |
     | created_at             |                     |               |                 |                 |
-    | category               | ?                   | *             |                 |                 |
+    | category               | ?                   | /             |                 |                 |
     | maintainer             |                     |               |                 |                 |
     | data_paths             |                     |               |                 |                 |
     | tags                   | ?                   | ✓             |                 |                 |
     | geography              |                     |               |                 |                 |
     | period                 |                     |               |                 |                 |
     |                        |                     |               |                 |                 |
-    | outputs                | ✓                   |               |                 |                 |
+    | outputs                | -                   |               |                 |                 |
     | _.name                 | ✓                   |               | ✓               |                 |
     | _.display_name         | ✓                   | ✓             | ✓               |                 |
     | _.description          | ✓                   | ✓             | ✓               |                 |
@@ -39,7 +39,7 @@ The bottom-up formats and the data extracted for use in alignment is described i
     | _.ontologies           |                     |               |                 |                 |
     | _.related_features     |                     |               |                 |                 |
 
-  scrape key: ✓ = required, ? = optional, - = organizational entry, * = to be added
+  scrape key: ✓ = required, ? = optional, - = organizational entry, / = used for specific API method
 
   * Model as [documented](https://github.com/uncharted-causemos/docs/blob/master/datacubes/model.schema.json) or [exemplified](https://github.com/uncharted-causemos/docs/blob/master/datacubes/model.schema.json).  The models are not presently scraped at all.
     | Field                  | Required for scrape | Used in index | Shown in output | Used internally |
