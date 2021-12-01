@@ -1,6 +1,6 @@
 The top-down concepts live in [ontologies](https://github.com/WorldModelers/Ontologies), usually the [flat](https://github.com/WorldModelers/Ontologies/blob/master/wm_flat_metadata.yml) or [compositional](https://github.com/WorldModelers/Ontologies/blob/master/CompositionalOntology_v2.1_metadata.yml) ones.
 
-A version of the bottom-up, [scraped data](https://drive.google.com/drive/folders/1TL4AKrYKR7ieDr7mqvDFjiA30bogvqqQ?usp=sharing) can be downloaded.  Here are the details of the formats and the data extracted for use in alignment.
+The bottom-up formats and the data extracted for use in alignment is described in the tables below.  A sample version of the [scraped data](https://drive.google.com/drive/folders/1TL4AKrYKR7ieDr7mqvDFjiA30bogvqqQ?usp=sharing) can be downloaded.  
 
 * Dojo ([Jataware](https://www.jataware.com/))
   * Indicator as [documented](https://github.com/uncharted-causemos/docs/blob/master/datacubes/indicator.schema.json) or [exemplified](https://github.com/uncharted-causemos/docs/blob/master/datacubes/indicator.example.json)
