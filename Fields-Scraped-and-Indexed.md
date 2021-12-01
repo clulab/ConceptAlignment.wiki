@@ -9,9 +9,9 @@ The bottom-up formats and the data extracted for use in alignment is described i
     | id                     | ✓                   |               | ✓               |                 |
     | name                   | ✓                   |               |                 |                 |
     | family_name            |                     |               |                 |                 |
-    | description            | ✓                   | ✓             |                 |                 |
+    | description            | ✓                   | *             |                 |                 |
     | created_at             |                     |               |                 |                 |
-    | category               | ?                   | ✓             |                 |                 |
+    | category               | ?                   | *             |                 |                 |
     | maintainer             |                     |               |                 |                 |
     | data_paths             |                     |               |                 |                 |
     | tags                   | ?                   | ✓             |                 |                 |
@@ -39,7 +39,7 @@ The bottom-up formats and the data extracted for use in alignment is described i
     | _.ontologies           |                     |               |                 |                 |
     | _.related_features     |                     |               |                 |                 |
 
-  scrape key: ✓ = required, ? = optional, - = organizational entry
+  scrape key: ✓ = required, ? = optional, - = organizational entry, * = to be added
 
   * Model as [documented](https://github.com/uncharted-causemos/docs/blob/master/datacubes/model.schema.json) or [exemplified](https://github.com/uncharted-causemos/docs/blob/master/datacubes/model.schema.json).  The models are not presently scraped at all.
     | Field                  | Required for scrape | Used in index | Shown in output | Used internally |
@@ -99,7 +99,7 @@ The bottom-up formats and the data extracted for use in alignment is described i
     | _.ontologies           |                     |               |                 |                 |
     | _.related_features     |                     |               |                 |                 |
 
-  scrape key: ✓ = required, ? = optional, - = organizational entry
+  scrape key: ✓ = required, ? = optional, - = organizational entry, * = to be added
 
 * SuperMaaS ([Galois](https://galois.com/)) as [documented](https://gitlab-ext.galois.com/world-modelers/galois-internal/supermaas/-/blob/master/docs/metadata.md) or from a [local copy](./SuperMaaS-Metadata)
   * Model
@@ -108,7 +108,7 @@ The bottom-up formats and the data extracted for use in alignment is described i
     | id                     | ✓                   |               | ✓               |                 |
     | created                | ✓                   |               |                 | ✓               |
     | name                   | ?                   |               |                 |                 |
-    | tags                   | ?                   |               |                 |                 |
+    | tags                   | ?                   | ✓             |                 |                 |
     | description            | ✓                   |               |                 |                 |
     |                        |                     |               |                 |                 |
     | parameters             | -                   |               |                 |                 |
@@ -130,7 +130,7 @@ The bottom-up formats and the data extracted for use in alignment is described i
     | created                      | ✓                   |               |                 | ✓               |
     | name                         |                     |               |                 |                 |
     | tags                         | ?                   | ✓             |                 |                 |
-    | description                  | ✓                   | ✓             |                 |                 |
+    | description                  | ✓                   |               |                 |                 |
     |                              |                     |               |                 |                 |
     | parameters                   | -                   |               |                 |                 |
     | _.name                       | ✓                   |               | ✓               |                 |
