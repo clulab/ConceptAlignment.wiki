@@ -9,35 +9,35 @@ The bottom-up formats and the data extracted for use in alignment is described i
     | id                     | ✓                   |               | ✓               |                 |
     | name                   | ✓                   |               |                 |                 |
     | family_name            |                     |               |                 |                 |
-    | description            | ✓                   |               |                 |                 |
-    | created_at             |                     |               |                 | ✓               |
-    | category               | ?                   |               |                 | ✓               |
-    | maintainer             |                     |               |                 | ✓               |
-    | data_paths             |                     |               |                 | ✓               |
-    | tags                   | ?                   |               |                 |                 |
-    | geography              |                     |               |                 | ✓               |
-    | period                 |                     |               |                 | ✓               |
+    | description            | ✓                   | ✓             |                 |                 |
+    | created_at             |                     |               |                 |                 |
+    | category               | ?                   | ✓             |                 |                 |
+    | maintainer             |                     |               |                 |                 |
+    | data_paths             |                     |               |                 |                 |
+    | tags                   | ?                   | ✓             |                 |                 |
+    | geography              |                     |               |                 |                 |
+    | period                 |                     |               |                 |                 |
     |                        |                     |               |                 |                 |
-    | outputs                | -                   |               |                 | ✓               |
+    | outputs                | ✓                   |               |                 |                 |
     | _.name                 | ✓                   |               | ✓               |                 |
-    | _.display_name         | ✓                   |               | ✓               |                 |
-    | _.description          | ?                   | ✓             | ✓               |                 |
-    | _.type                 | ?                   | ✓             | ✓               |                 |
-    | _.unit                 | ?                   | ✓             | ✓               |                 |
-    | _.unit_description     | ?                   | ✓             | ✓               |                 |
-    | _.ontologies           | ?                   | ✓             | ✓               |                 |
-    | _.is_primary           | ?                   | ✓             | ✓               |                 |
-    | _.data_resolution      | ?                   | ✓             | ✓               |                 |
+    | _.display_name         | ✓                   | ✓             | ✓               |                 |
+    | _.description          | ✓                   | ✓             | ✓               |                 |
+    | _.type                 |                     |               |                 |                 |
+    | _.unit                 |                     |               |                 |                 |
+    | _.unit_description     |                     |               |                 |                 |
+    | _.ontologies           |                     |               |                 |                 |
+    | _.is_primary           |                     |               |                 |                 |
+    | _.data_resolution      |                     |               |                 |                 |
     |                        |                     |               |                 |                 |
-    | qualifier_outputs      | -                   |               |                 | ✓               |
+    | qualifier_outputs      | -                   |               |                 |                 |
     | _.name                 | ✓                   |               | ✓               |                 |
-    | _.display_name         | ✓                   |               | ✓               |                 |
-    | _.description          | ?                   | ✓             | ✓               |                 |
-    | _.type                 | ?                   | ✓             | ✓               |                 |
-    | _.unit                 | ?                   | ✓             | ✓               |                 |
-    | _.unit_description     | ?                   | ✓             | ✓               |                 |
-    | _.ontologies           | ?                   | ✓             | ✓               |                 |
-    | _.related_features     | ?                   | ✓             | ✓               |                 |
+    | _.display_name         | ✓                   | ✓             | ✓               |                 |
+    | _.description          | ✓                   | ✓             | ✓               |                 |
+    | _.type                 |                     |               |                 |                 |
+    | _.unit                 |                     |               |                 |                 |
+    | _.unit_description     |                     |               |                 |                 |
+    | _.ontologies           |                     |               |                 |                 |
+    | _.related_features     |                     |               |                 |                 |
 
   scrape key: ✓ = required, ? = optional, - = organizational entry
 
