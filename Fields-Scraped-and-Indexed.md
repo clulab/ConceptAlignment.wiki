@@ -2,7 +2,46 @@ A recent version of the bottom-up, [scraped data](https://drive.google.com/drive
 
 The top-down concepts live in [ontologies](https://github.com/WorldModelers/Ontologies), usually the [flat](https://github.com/WorldModelers/Ontologies/blob/master/wm_flat_metadata.yml) or [compositional](https://github.com/WorldModelers/Ontologies/blob/master/CompositionalOntology_v2.1_metadata.yml) ones.
 
-* SuperMaaS (Galois) as [documented](https://gitlab-ext.galois.com/world-modelers/galois-internal/supermaas/-/blob/master/docs/metadata.md) or from a [local copy](./SuperMaaS-Metadata)
+* Dojo ([Jataware](https://www.jataware.com/))
+  * Indicator as [documented](https://github.com/uncharted-causemos/docs/blob/master/datacubes/indicator.schema.json) or [exemplified](https://github.com/uncharted-causemos/docs/blob/master/datacubes/indicator.example.json)
+    | Field                  | Required for scrape | Used in index | Shown in output | Used internally |
+    | ---------------------- | :-----------------: | :-----------: | :-------------: | :-------------: |
+    | id                     | ✓                   |               | ✓               |                 |
+    | created                | ✓                   |               |                 | ✓               |
+    | name                   | ?                   |               |                 |                 |
+    | tags                   | ?                   |               |                 |                 |
+    | description            | ✓                   |               |                 |                 |
+    | parameters             | -                   |               |                 | ✓               |
+    | parameters.name        | ✓                   |               | ✓               |                 |
+    | parameters.tags        | ?                   | ✓             |                 |                 |
+    | parameters.description | ?                   | ✓             | ✓               |                 |
+    | outputs                | -                   |               |                 | ✓               |
+    | outputs.name           | ✓                   |               | ✓               |                 |
+    | outputs.tags           | ?                   | ✓             |                 |                 |
+    | outputs.description    | ?                   | ✓             | ✓               |                 |
+
+  scrape key: ✓ = required, ? = optional, - = organizational entry
+
+  * Model as [documented](https://github.com/uncharted-causemos/docs/blob/master/datacubes/model.schema.json) or [exemplified](https://github.com/uncharted-causemos/docs/blob/master/datacubes/model.schema.json)
+    | Field                  | Required for scrape | Used in index | Shown in output | Used internally |
+    | ---------------------- | :-----------------: | :-----------: | :-------------: | :-------------: |
+    | id                     | ✓                   |               | ✓               |                 |
+    | created                | ✓                   |               |                 | ✓               |
+    | name                   | ?                   |               |                 |                 |
+    | tags                   | ?                   |               |                 |                 |
+    | description            | ✓                   |               |                 |                 |
+    | parameters             | -                   |               |                 | ✓               |
+    | parameters.name        | ✓                   |               | ✓               |                 |
+    | parameters.tags        | ?                   | ✓             |                 |                 |
+    | parameters.description | ?                   | ✓             | ✓               |                 |
+    | outputs                | -                   |               |                 | ✓               |
+    | outputs.name           | ✓                   |               | ✓               |                 |
+    | outputs.tags           | ?                   | ✓             |                 |                 |
+    | outputs.description    | ?                   | ✓             | ✓               |                 |
+
+  scrape key: ✓ = required, ? = optional, - = organizational entry
+
+* SuperMaaS ([Galois](https://galois.com/)) as [documented](https://gitlab-ext.galois.com/world-modelers/galois-internal/supermaas/-/blob/master/docs/metadata.md) or from a [local copy](./SuperMaaS-Metadata)
   * Model
     | Field                  | Required for scrape | Used in index | Shown in output | Used internally |
     | ---------------------- | :-----------------: | :-----------: | :-------------: | :-------------: |
@@ -40,7 +79,7 @@ The top-down concepts live in [ontologies](https://github.com/WorldModelers/Onto
 
   scrape key: ✓ = required, ? = optional, - = organizational entry
 
-* ISI (Information Sciences Institute, USC Viterbi) as [documented](https://datamart-upload.readthedocs.io/en/latest/)
+* ISI ([Information Sciences Institute](https://www.isi.edu/), USC Viterbi) as [documented](https://datamart-upload.readthedocs.io/en/latest/)
   * Datamart
     | Field                        | Required for scrape | Used in index | Shown in output | Used internally |
     | ---------------------------- | :-----------------: | :-----------: | :-------------: | :-------------: |
