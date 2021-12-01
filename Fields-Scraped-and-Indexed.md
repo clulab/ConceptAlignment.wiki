@@ -7,18 +7,37 @@ A version of the bottom-up, [scraped data](https://drive.google.com/drive/folder
     | Field                  | Required for scrape | Used in index | Shown in output | Used internally |
     | ---------------------- | :-----------------: | :-----------: | :-------------: | :-------------: |
     | id                     | ✓                   |               | ✓               |                 |
-    | created                | ✓                   |               |                 | ✓               |
-    | name                   | ?                   |               |                 |                 |
-    | tags                   | ?                   |               |                 |                 |
+    | name                   | ✓                   |               |                 |                 |
+    | family_name            |                     |               |                 |                 |
     | description            | ✓                   |               |                 |                 |
-    | parameters             | -                   |               |                 | ✓               |
-    | parameters.name        | ✓                   |               | ✓               |                 |
-    | parameters.tags        | ?                   | ✓             |                 |                 |
-    | parameters.description | ?                   | ✓             | ✓               |                 |
+    | created_at             |                     |               |                 | ✓               |
+    | category               | ?                   |               |                 | ✓               |
+    | maintainer             |                     |               |                 | ✓               |
+    | data_paths             |                     |               |                 | ✓               |
+    | tags                   | ?                   |               |                 |                 |
+    | geography              |                     |               |                 | ✓               |
+    | period                 |                     |               |                 | ✓               |
+    |                        |                     |               |                 |                 |
     | outputs                | -                   |               |                 | ✓               |
-    | outputs.name           | ✓                   |               | ✓               |                 |
-    | outputs.tags           | ?                   | ✓             |                 |                 |
-    | outputs.description    | ?                   | ✓             | ✓               |                 |
+    | _.name                 | ✓                   |               | ✓               |                 |
+    | _.display_name         | ✓                   |               | ✓               |                 |
+    | _.description          | ?                   | ✓             | ✓               |                 |
+    | _.type                 | ?                   | ✓             | ✓               |                 |
+    | _.unit                 | ?                   | ✓             | ✓               |                 |
+    | _.unit_description     | ?                   | ✓             | ✓               |                 |
+    | _.ontologies           | ?                   | ✓             | ✓               |                 |
+    | _.is_primary           | ?                   | ✓             | ✓               |                 |
+    | _.data_resolution      | ?                   | ✓             | ✓               |                 |
+    |                        |                     |               |                 |                 |
+    | qualifier_outputs      | -                   |               |                 | ✓               |
+    | _.name                 | ✓                   |               | ✓               |                 |
+    | _.display_name         | ✓                   |               | ✓               |                 |
+    | _.description          | ?                   | ✓             | ✓               |                 |
+    | _.type                 | ?                   | ✓             | ✓               |                 |
+    | _.unit                 | ?                   | ✓             | ✓               |                 |
+    | _.unit_description     | ?                   | ✓             | ✓               |                 |
+    | _.ontologies           | ?                   | ✓             | ✓               |                 |
+    | _.related_features     | ?                   | ✓             | ✓               |                 |
 
   scrape key: ✓ = required, ? = optional, - = organizational entry
 
@@ -50,14 +69,16 @@ A version of the bottom-up, [scraped data](https://drive.google.com/drive/folder
     | name                   | ?                   |               |                 |                 |
     | tags                   | ?                   |               |                 |                 |
     | description            | ✓                   |               |                 |                 |
+    |                        |                     |               |                 |                 |
     | parameters             | -                   |               |                 | ✓               |
-    | parameters.name        | ✓                   |               | ✓               |                 |
-    | parameters.tags        | ?                   | ✓             |                 |                 |
-    | parameters.description | ?                   | ✓             | ✓               |                 |
+    | _.name                 | ✓                   |               | ✓               |                 |
+    | _.tags                 | ?                   | ✓             |                 |                 |
+    | _.description          | ?                   | ✓             | ✓               |                 |
+    |                        |                     |               |                 |                 |
     | outputs                | -                   |               |                 | ✓               |
-    | outputs.name           | ✓                   |               | ✓               |                 |
-    | outputs.tags           | ?                   | ✓             |                 |                 |
-    | outputs.description    | ?                   | ✓             | ✓               |                 |
+    | _.name                 | ✓                   |               | ✓               |                 |
+    | _.tags                 | ?                   | ✓             |                 |                 |
+    | _.description          | ?                   | ✓             | ✓               |                 |
 
   scrape key: ✓ = required, ? = optional, - = organizational entry
 
@@ -69,13 +90,16 @@ A version of the bottom-up, [scraped data](https://drive.google.com/drive/folder
     | name                         |                     |               |                 |                 |
     | tags                         | ?                   | ✓             |                 |                 |
     | description                  | ✓                   | ✓             |                 |                 |
+    |                              |                     |               |                 |                 |
     | parameters                   | -                   |               |                 | ✓               |
-    | parameters.name              | ✓                   |               | ✓               |                 |
-    | parameters.description       | ?                   | ✓             | ✓               |                 |
+    | _.name                       | ✓                   |               | ✓               |                 |
+    | _.description                | ?                   | ✓             | ✓               |                 |
+    |                              |                     |               |                 |                 |
     | independent_vars             | -                    |               |                 | ✓               |
-    | independent_vars._           | ✓                   |               | ✓               |                 |
+    | \_._                         | ✓                   |               | ✓               |                 |
+    |                              |                     |               |                 |                 |
     | dependent_vars               | -                   |               |                 | ✓               |
-    | dependent_vars._             | ✓                   |               | ✓               |                 |
+    | \_._                         | ✓                   |               | ✓               |                 |
 
   scrape key: ✓ = required, ? = optional, - = organizational entry
 
