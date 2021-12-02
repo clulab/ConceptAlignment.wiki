@@ -44,24 +44,24 @@ The bottom-up formats and the data extracted for use in alignment is described i
   * Model as [documented](https://github.com/uncharted-causemos/docs/blob/master/datacubes/model.schema.json) or [exemplified](https://github.com/uncharted-causemos/docs/blob/master/datacubes/model.schema.json).  The models are not presently scraped at all.
     | Field                  | Required for scrape | Used in index | Shown in output | Used internally |
     | ---------------------- | :-----------------: | :-----------: | :-------------: | :-------------: |
-    | id                     |                     |               |                 |                 |
-    | name                   |                     |               |                 |                 |
+    | id                     | ✓                   |               | ✓               |                 |
+    | name                   | ✓                   |               |                 |                 |
     | family_name            |                     |               |                 |                 |
-    | description            |                     |               |                 |                 |
+    | description            | ✓                   | /             |                 |                 |
     | created_at             |                     |               |                 |                 |
-    | category               |                     |               |                 |                 |
+    | category               | ?                   | /             |                 |                 |
     | maintainer             |                     |               |                 |                 |
     | image                  |                     |               |                 |                 |
     | observed_data          |                     |               |                 |                 |
     | is_stochastic          |                     |               |                 |                 |
-    | tags                   |                     |               |                 |                 |
+    | tags                   | ?                   | ✓             |                 |                 |
     | geography              |                     |               |                 |                 |
     | period                 |                     |               |                 |                 |
     |                        |                     |               |                 |                 |
-    | parameters             |                     |               |                 |                 |
-    | _.name                 |                     |               |                 |                 |
-    | _.display_name         |                     |               |                 |                 |
-    | _.description          |                     |               |                 |                 |
+    | parameters             | -                   |               |                 |                 |
+    | _.name                 | ✓                   |               | ✓               |                 |
+    | _.display_name         | ✓                   | ✓             | ✓               |                 |
+    | _.description          | ✓                   | ✓             | ✓               |                 |
     | _.type                 |                     |               |                 |                 |
     | _.unit                 |                     |               |                 |                 |
     | _.unit_description     |                     |               |                 |                 |
@@ -74,10 +74,10 @@ The bottom-up formats and the data extracted for use in alignment is described i
     | _.min                  |                     |               |                 |                 |
     | _.max                  |                     |               |                 |                 |
     |                        |                     |               |                 |                 |
-    | outputs                |                     |               |                 |                 |
-    | _.name                 |                     |               |                 |                 |
-    | _.display_name         |                     |               |                 |                 |
-    | _.description          |                     |               |                 |                 |
+    | outputs                | -                   |               |                 |                 |
+    | _.name                 | ✓                   |               | ✓               |                 |
+    | _.display_name         | ✓                   | ✓             | ✓               |                 |
+    | _.description          | ✓                   | ✓             | ✓               |                 |
     | _.type                 |                     |               |                 |                 |
     | _.unit                 |                     |               |                 |                 |
     | _.unit_description     |                     |               |                 |                 |
@@ -89,10 +89,10 @@ The bottom-up formats and the data extracted for use in alignment is described i
     | _.min                  |                     |               |                 |                 |
     | _.max                  |                     |               |                 |                 |
     |                        |                     |               |                 |                 |
-    | qualifier_outputs      |                     |               |                 |                 |
-    | _.name                 |                     |               |                 |                 |
-    | _.display_name         |                     |               |                 |                 |
-    | _.description          |                     |               |                 |                 |
+    | qualifier_outputs      | -                   |               |                 |                 |
+    | _.name                 | ✓                   |               | ✓               |                 |
+    | _.display_name         | ✓                   | ✓             | ✓               |                 |
+    | _.description          | ✓                   | ✓             | ✓               |                 |
     | _.type                 |                     |               |                 |                 |
     | _.unit                 |                     |               |                 |                 |
     | _.unit_description     |                     |               |                 |                 |
